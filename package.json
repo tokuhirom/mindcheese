@@ -45,6 +45,6 @@
   "files": [
     "dist/*.js",
     "styles/*.css",
-    "types/**/*.d.ts"
+    "dist/src/**/*.d.ts"
   ]
 }
