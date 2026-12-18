@@ -17,6 +17,8 @@ Here's a demo site: https://tokuhirom.github.io/mindcheese/index.html
 ## Synopsis
 
 ```javascript
+import { MindCheese } from "mindcheese";
+
 const container = document.getElementById("container");
 const mindCheese = new MindCheese(container);
 mindCheese.showNodeTree({
