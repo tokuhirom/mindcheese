@@ -202,7 +202,7 @@ export class Draggable {
     for (const nodeid in nodes) {
       let np: Point, sp: Point;
       const node = nodes[nodeid];
-      let distance = 0;
+      let distance: number;
       if (node.isroot || node.direction == direct) {
         if (node.id == this.activeNode!.id) {
           continue;
